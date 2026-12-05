@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-04 20:41",
+ "checked_at": "2026-12-05 12:38",
  "level": "ok",
  "unchanged": false,
- "data_hash": "48310e8f71d5c7a8",
- "data_generated_at": "2026-12-04 20:41",
+ "data_hash": "382edfe9d1957a50",
+ "data_generated_at": "2026-12-05 12:38",
  "n_rounds": 2,
  "rounds": [
   {
@@ -17,7 +17,7 @@
    "post": false
   }
  ],
- "ga4_until": "2026-12-03",
+ "ga4_until": "2026-12-04",
  "wide_date": "2026-10-19",
  "next_measure": [],
  "notices": [],
@@ -48,8 +48,8 @@
   },
   {
    "lv": "ok",
-   "l": "GA4（toyota.jp）：12/3 までのデータ"
+   "l": "GA4（toyota.jp）：12/4 までのデータ"
   }
  ],
- "published": "2026-12-04 20:41"
+ "published": "2026-12-05 12:38"
 }
