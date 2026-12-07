@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-07 12:25",
+ "checked_at": "2026-12-07 13:37",
  "level": "ok",
  "unchanged": false,
- "data_hash": "0b39f281d85bf8b5",
- "data_generated_at": "2026-12-07 12:25",
+ "data_hash": "382db67de28bf073",
+ "data_generated_at": "2026-12-07 13:36",
  "n_rounds": 2,
  "rounds": [
   {
@@ -51,5 +51,5 @@
    "l": "GA4（toyota.jp）：12/6 までのデータ"
   }
  ],
- "published": "2026-12-07 12:25"
+ "published": "2026-12-07 13:36"
 }
